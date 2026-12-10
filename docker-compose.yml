@@ -28,6 +28,12 @@ services:
     networks:
       - project3-network
 
+  go-api-2:
+    build: ./go-api
+    container_name: go-api-2
+    networks:
+      - project3-network
+
   nginx:
     build: ./nginx
     container_name: nginx

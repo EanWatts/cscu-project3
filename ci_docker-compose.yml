@@ -29,6 +29,12 @@ services:
     networks:
       - project3-network
 
+  go-api-2:
+    image: ${DOCKER_USER}/project3-go-api:${SHA}
+    container_name: go-api-2
+    networks:
+      - project3-network
+
   nginx:
     image: ${DOCKER_USER}/project3-nginx:${SHA}
     container_name: nginx
@@ -38,6 +44,7 @@ services:
       - frontend
       - dotnet-api
       - go-api
+      - go-api-2
     networks:
       - project3-network
 
